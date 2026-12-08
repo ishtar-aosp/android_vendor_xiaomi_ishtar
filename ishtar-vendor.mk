@@ -796,6 +796,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/ishtar/proprietary/odm/etc/camera/xiaomiSceneDetection.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomiSceneDetection.xml \
     vendor/xiaomi/ishtar/proprietary/odm/etc/camera/xmi_slmt_4x_1080p.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/xmi_slmt_4x_1080p.dlc \
     vendor/xiaomi/ishtar/proprietary/odm/etc/camera/xmi_slmt_4x_720p.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/xmi_slmt_4x_720p.dlc \
+    vendor/xiaomi/ishtar/proprietary/odm/etc/cit_param_config.json:$(TARGET_COPY_OUT_ODM)/etc/cit_param_config.json \
     vendor/xiaomi/ishtar/proprietary/odm/etc/df_default.xml:$(TARGET_COPY_OUT_ODM)/etc/df_default.xml \
     vendor/xiaomi/ishtar/proprietary/odm/etc/disp0/mdss_dsi_m1_42_02_0a_dsc_cmd/clstc/ClstcLut0.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_m1_42_02_0a_dsc_cmd/clstc/ClstcLut0.txt \
     vendor/xiaomi/ishtar/proprietary/odm/etc/disp0/mdss_dsi_m1_42_02_0a_dsc_cmd/clstc/ClstcLutInfo.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_m1_42_02_0a_dsc_cmd/clstc/ClstcLutInfo.txt \
@@ -1414,7 +1415,9 @@ PRODUCT_PACKAGES += \
     libmfec \
     libmiSAT \
     libmiSATTranslate \
+    libmiSensorCtrl \
     libmiZA \
+    libmi_dspp \
     libmi_hdr_raw \
     libmi_llhdr_raw \
     libmi_mfnr_raw \
@@ -1485,6 +1488,7 @@ PRODUCT_PACKAGES += \
     libremosaic_wrapper \
     libremosaiclib \
     librfs_warp \
+    libsdr2hdr \
     libsfeShiftExtrapolation \
     libshadowhook \
     libsupermoon \
@@ -1493,6 +1497,7 @@ PRODUCT_PACKAGES += \
     libubifocus \
     libvideoBokeh \
     libvideoml \
+    libvideomode \
     libvidhance \
     libvidhance_active_ois \
     libvidhance_face_stabilizer \
